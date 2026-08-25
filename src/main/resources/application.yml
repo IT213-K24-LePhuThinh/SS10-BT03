@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: ss10-bt03
+  ai:
+    openai:
+      base-url: ${AI_BASE_URL:https://openrouter.ai/api/v1}
+      api-key: ${AI_API_KEY}
+      chat:
+        options:
+          model: ${AI_MODEL:ag/gemini-2.5-flash}
+          temperature: 0.1
+
+langfuse:
+  registry:
+    base-url: ${LANGFUSE_HOST:http://localhost:3000}
+    public-key: ${LANGFUSE_PUBLIC_KEY:pk-lf-9d40511a-4dbe-4493-a276-779e95af587a}
+    secret-key: ${LANGFUSE_SECRET_KEY:sk-lf-dbbb7004-c524-4a15-a269-4e2c6901e5e1}
+    transfer-prompt-name: rikkeipay-transfer
+    transfer-prompt-label: production
+
+server:
+  port: 8083
